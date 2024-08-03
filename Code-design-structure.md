@@ -32,6 +32,8 @@ Na opstarten MCU:
 
 Setting mode:  
  bediening met rotery encoder: draaien met of tegen de klok + selectie via drukknop encoder
-
+ 
  Setting mode melding op scherm 2 sec.
  menu structuur: 1) draaiknp/fdr wijzigen 2) drukknop 3) global settings 4) exit setting mode
+
+ per menu stap: aanpassen waarden. Uit deze menu stap: via exit knop
