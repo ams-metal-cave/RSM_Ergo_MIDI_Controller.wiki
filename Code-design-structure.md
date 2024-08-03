@@ -1,10 +1,11 @@
 Welcome to the RSM_Ergo_MIDI_Controller wiki!
 
-Na opstarten MCU: 
+Na opstarten MCU:
 1) op lCD naam controller + versie code
-2A) normale running mode midi controller: knoppen/fader/draaiknoppen versturen MIDI codes + verstuurde code/ waarde wordt getoond op LCD 2x16 I2C
-2B) setting mode:
-    2B.1) Continuous controllers (draaiknoppen, slider):
+2A) normale running mode midi controller: geen knoppen oid gebruiken
+    knoppen/fader/draaiknoppen versturen MIDI codes + verstuurde code/ waarde wordt getoond op LCD 2x16 I2C
+2B) setting mode: encoder drukknop 3 sec ingedrukt houden
+    2B.1) draaiknoppen, slider:
             - MIDI kanaal (global of custom)
             - MIDI CC
                  * Controller nummer
@@ -29,3 +30,8 @@ Na opstarten MCU:
              - Tempo BMP
 
 
+Setting mode:  
+ bediening met rotery encoder: draaien met of tegen de klok + selectie via drukknop encoder
+
+ Setting mode melding op scherm 2 sec.
+ menu structuur: 1) draaiknp/fdr wijzigen 2) drukknop 3) global settings 4) exit setting mode
